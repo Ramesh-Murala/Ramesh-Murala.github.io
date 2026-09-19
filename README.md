@@ -1,5 +1,9 @@
 # Ramesh Murala — Portfolio
 
+This repository contains the GitHub Pages edition of my portfolio and its Pages deployment workflow. The separate [ramesh-portfolio](https://github.com/Ramesh-Murala/ramesh-portfolio) repository also contains portfolio source; these are website variants, not separate AI engineering projects.
+
+For evaluated AI projects, start with [Structured Output Agent](https://github.com/Ramesh-Murala/Structured-Output-Agent) and [RAG Agent with Citation Validation](https://github.com/Ramesh-Murala/RAG-Agent-with-Citation).
+
 A single-page React portfolio (Tailwind + Framer Motion) built on top of Create React App / CRACO.
 
 ## Setup
